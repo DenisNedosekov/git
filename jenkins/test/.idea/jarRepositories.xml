@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="RemoteRepositoriesConfiguration">
+    <remote-repository>
+      <option name="id" value="usbp" />
+      <option name="name" value="Nexus Maven repo" />
+      <option name="url" value="https://maven.repo-ci.sfera.inno.local/repository/usbp-maven-pub" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="supply" />
+      <option name="name" value="supply" />
+      <option name="url" value="https://sfera.inno.local/app/repo-distr/api/repository/erpv-maven" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="central" />
+      <option name="name" value="Central Repository" />
+      <option name="url" value="https://repo.maven.apache.org/maven2" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="nexus-cd" />
+      <option name="name" value="nexus-cd" />
+      <option name="url" value="https://maven.repo-ci.sfera.inno.local/repository/erpv-maven-test" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="tsrm" />
+      <option name="name" value="Nexus Maven repo" />
+      <option name="url" value="https://maven.repo-ci.sfera.inno.local/repository/tsrm-maven-pub" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="central" />
+      <option name="name" value="central" />
+      <option name="url" value="https://maven.repo-ci.sfera.inno.local/repository/erpv-maven/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="central" />
+      <option name="name" value="Maven Central repository" />
+      <option name="url" value="https://repo1.maven.org/maven2" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="tsau" />
+      <option name="name" value="Nexus Maven repo" />
+      <option name="url" value="https://maven.repo-ci.sfera.inno.local/repository/tsau-maven-pub" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="jboss.community" />
+      <option name="name" value="JBoss Community repository" />
+      <option name="url" value="https://repository.jboss.org/nexus/content/repositories/public/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="tsaj" />
+      <option name="name" value="Nexus Maven repo" />
+      <option name="url" value="https://maven.repo-ci.sfera.inno.local/repository/tsaj-maven-pub" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="jenkins-ci-releases" />
+      <option name="name" value="jenkins-ci-releases" />
+      <option name="url" value="https://repo.jenkins-ci.org/releases/" />
+    </remote-repository>
+  </component>
+</project>
